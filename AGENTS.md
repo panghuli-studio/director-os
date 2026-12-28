@@ -17,3 +17,12 @@
 
 推演过程、否决理由、调研证据不进这个仓库。这里只留结论：系统长什么样、
 为什么这么定。
+
+
+<!-- studio:governance:start -->
+## Studio collaboration
+
+- Read the repository and directory instructions before editing. Keep each PR focused and preserve unrelated changes.
+- Validate affected components and report the checks and any gaps. Keep credentials, user records and private infrastructure details out of commits, logs and PRs.
+- For shared changes, identify affected clients and release channels. A merge reminder requests a decision. Follow the project's release authorization and verify the published version separately.
+<!-- studio:governance:end -->
